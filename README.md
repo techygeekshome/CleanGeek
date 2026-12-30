@@ -10,7 +10,7 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/CleanGeek?label=version&color=4c9bff)](https://github.com/techygeekshome/CleanGeek/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4)](#getting-it-running)
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=cleangeek)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
 [Download](#download--run) · [What it does](#what-it-does) · [Screenshots](#screenshots) · [What it refuses to do](#what-it-refuses-to-do) · [Build from source](#build-from-source) · [Licence](#licence)
@@ -185,7 +185,7 @@ with no files to lose. Everything that talks to Windows is in `src/CleanGeek`.
 ## Support & contributing
 
 Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/CleanGeek/issues)
-or [get in touch](https://techygeekshome.info/contact/). Contributions are welcome — see
+or [get in touch](https://techygeekshome.info/contact/?utm_source=github&utm_medium=referral&utm_campaign=cleangeek). Contributions are welcome — see
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## ☕ Support
@@ -207,8 +207,8 @@ Free for everyone, including commercial use.
 
 <div align="center">
 
-Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info)
+Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=cleangeek)
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Facebook](https://www.facebook.com/techygeeks.home) · [Instagram](https://www.instagram.com/andrewarmstrongtgh)
+[Website](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=cleangeek) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Facebook](https://www.facebook.com/techygeeks.home) · [Instagram](https://www.instagram.com/andrewarmstrongtgh)
 
 </div>
