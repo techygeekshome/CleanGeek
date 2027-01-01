@@ -25,6 +25,14 @@ public static class AppMetadata
         IconUri = "avares://CleanGeek/Assets/cleangeek.png",
         LicenceLine =
             "GPL-3.0. Free to use, including at work. No paid tier, no subscription, no upsell.",
+        Guides = new[]
+        {
+            new Guide("Free up disk space on Windows 11", "https://techygeekshome.info/free-up-disk-space-windows-11/"),
+            new Guide("Clear the Temp folder by hand", "https://techygeekshome.info/clear-temp-folder-windows/"),
+            new Guide("Remove the Windows.old folder", "https://techygeekshome.info/how-to-remove-windowsold-after-windows/"),
+            new Guide("Shrink the WinSxS folder safely", "https://techygeekshome.info/clear-winsxs-folder-windows-11/"),
+            new Guide("Speed up Windows 11", "https://techygeekshome.info/how-to-speed-up-windows-11/")
+        },
         Credits = new[]
         {
             new Credit("Avalonia", "MIT", "https://avaloniaui.net/")

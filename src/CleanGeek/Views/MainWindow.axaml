@@ -39,6 +39,9 @@
 
         <StackPanel DockPanel.Dock="Bottom" Spacing="10">
           <StackPanel Spacing="6">
+            <Button x:Name="WhatsNewButton" Classes="ghost" Content="See what's new"
+                    IsVisible="{Binding JustUpdated}" />
+            <Button x:Name="GuidesButton" Classes="ghost" Content="Guides" />
             <Button x:Name="CheckUpdatesButton" Classes="ghost" Content="Check for updates" />
             <Button x:Name="AboutButton" Classes="ghost" Content="About" />
           </StackPanel>

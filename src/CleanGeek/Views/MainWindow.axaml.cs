@@ -21,11 +21,31 @@ public partial class MainWindow : Window
         try
         {
             AboutButton.Click += (_, _) => ShowAbout();
+            GuidesButton.Flyout = GuidesMenu();
+            WhatsNewButton.Click += (_, _) => TechyGeeksHome.Common.AppInfo.OpenUrl(
+                AppMetadata.Info.ProductUrl, "whats-new");
             CheckUpdatesButton.Click += async (_, _) => await CheckForUpdatesAsync();
         }
         catch (Exception ex)
         {
             CleanGeek.Services.Log.Write("Could not wire the About buttons: " + ex);
+        }
+    }
+
+    /// <summary>The list is built in. Nothing is fetched, and a page only opens when it is clicked.</summary>
+    private static MenuFlyout GuidesMenu()
+    {
+        var menu = new MenuFlyout { Placement = PlacementMode.RightEdgeAlignedBottom };
+        foreach (var guide in AppMetadata.Info.Guides) Add(guide.Title, guide.Url);
+        menu.Items.Add(new Separator());
+        Add("More guides at techygeekshome.info", AppMetadata.Info.WebsiteUrl);
+        return menu;
+
+        void Add(string title, string url)
+        {
+            var item = new MenuItem { Header = title };
+            item.Click += (_, _) => TechyGeeksHome.Common.AppInfo.OpenUrl(url, "guides");
+            menu.Items.Add(item);
         }
     }
 

@@ -5,6 +5,8 @@
     <RootNamespace>CleanGeek.Tests</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
+    <!-- The one shared file with no Avalonia in it, so the tests stay free of it too. -->
+    <Compile Include="..\..\src\TechyGeeksHome.Common\SiteLinks.cs" Link="SiteLinks.cs" />
     <ProjectReference Include="..\..\src\CleanGeek.Core\CleanGeek.Core.csproj" />
   </ItemGroup>
 </Project>

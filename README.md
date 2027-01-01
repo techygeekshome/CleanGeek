@@ -71,6 +71,8 @@ This is the other category with a deservedly poor reputation, so again, plainly:
   deletes on a schedule; there is no command line that can.
 - ℹ️ **About and Check for updates** — the same two buttons every TechyGeeksHome tool has, at the
   foot of the sidebar. The update check runs only when you press it.
+- 📖 **Guides** — five of our articles on freeing up space. The list is built in, and a page only
+  opens in your browser when you click it.
 - 🔒 **Skips anything in use** — nothing is removed from under a running process.
 
 ### Where 1.0 stops
@@ -161,6 +163,9 @@ newer version it offers you the release page, and that is all.
 
 Nothing is requested when the app starts. Open it, use it, close it, and it makes no network
 connection at all.
+
+If you click a link to our website, the link says which app it came from, so we can count visits.
+It says nothing about you, and the app itself sends nothing.
 
 ## Build from source
 
