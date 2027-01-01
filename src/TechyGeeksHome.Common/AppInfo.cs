@@ -44,6 +44,9 @@ public sealed class AppInfo
 
     public IReadOnlyList<Credit> Credits { get; init; } = Array.Empty<Credit>();
 
+    /// <summary>Articles on our website for the Guides menu.</summary>
+    public IReadOnlyList<Guide> Guides { get; init; } = Array.Empty<Guide>();
+
     public string RepositoryUrl => $"https://github.com/{GitHubOwner}/{GitHubRepo}";
     public string IssuesUrl => $"{RepositoryUrl}/issues";
     public string ReleasesUrl => $"{RepositoryUrl}/releases";
@@ -69,11 +72,15 @@ public sealed class AppInfo
         }
     }
 
-    /// <summary>Opens a URL in the user's default browser. Never throws.</summary>
-    public static void OpenUrl(string url)
+    /// <summary>
+    /// Opens a URL in the user's default browser. Never throws. A link to our own website is
+    /// labelled with the app and <paramref name="place"/>, see <see cref="SiteLinks"/>.
+    /// </summary>
+    public static void OpenUrl(string url, string place = "about")
     {
         try
         {
+            url = SiteLinks.Label(url, Assembly.GetEntryAssembly()?.GetName().Name ?? "app", place);
             Process.Start(new ProcessStartInfo(url) { UseShellExecute = true });
         }
         catch

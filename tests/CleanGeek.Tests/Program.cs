@@ -12,5 +12,6 @@ UninstallGateTests.Run();
 StartupPolicyTests.Run();
 ScheduleTests.Run();
 ByteSizeTests.Run();
+SiteLinksTests.Run();
 
 return Check.Report();

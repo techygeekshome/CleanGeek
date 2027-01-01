@@ -24,6 +24,7 @@ public sealed class ShellViewModel : ObservableObject
     public ShellViewModel()
     {
         _settings.Load();
+        JustUpdated = _settings.NoteVersion(AppInfo.Version);
 
         ScanCommand = new RelayCommand(() => _ = ScanAsync(), () => !Busy);
         CleanCommand = new RelayCommand(StartClean, () => !Busy && Scanned && SelectedBytes > 0);
@@ -54,6 +55,9 @@ public sealed class ShellViewModel : ObservableObject
     public RelayCommand ShowInstalled { get; }
     public RelayCommand ShowStartup { get; }
     public RelayCommand ShowSettings { get; }
+
+    /// <summary>Shows "See what's new" until the app is closed.</summary>
+    public bool JustUpdated { get; }
 
     public string BrandName => AppInfo.Name;
     public string BrandBy => "by " + AppInfo.By;
